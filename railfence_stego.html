@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rail Fence + Stego Output</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f8f8f8;
+    }
+    .container {
+      background-color: white;
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+      border: 1px solid #ddd;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .field {
+      margin-bottom: 12px;
+    }
+    .field label {
+      font-weight: bold;
+      display: inline-block;
+      width: 160px;
+    }
+    .terminal {
+      background-color: #222;
+      color: #0f0;
+      padding: 15px;
+      border-radius: 4px;
+      font-family: "Courier New", monospace;
+      white-space: pre-wrap;
+      margin-top: 20px;
+    }
+    .images {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 30px;
+    }
+    .images img {
+      border: 1px solid #ccc;
+      max-width: 45%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Output — Rail Fence + Image Steganography</h1>
+
+    <div class="field">
+      <label>Rail Key:</label> <span id="railKey">2</span>
+    </div>
+    <div class="field">
+      <label>Original Message:</label> <span id="originalMsg">Mihir Dabhi</span>
+    </div>
+    <div class="field">
+      <label>Ciphertext:</label> <span id="ciphertext">MIHRDABI</span>
+    </div>
+    <div class="field">
+      <label>Stego Image Path:</label> <span id="stegoPath">stego.png</span>
+    </div>
+    <div class="field">
+      <label>Hidden (Encrypted) Msg:</label> <span id="hiddenEncrypted">MIHRDABI</span>
+    </div>
+    <div class="field">
+      <label>Decrypted Message:</label> <span id="decryptedMsg">Mihir Dabhi</span>
+    </div>
+
+    <div class="terminal">
+      ====== Rail Fence Cipher + Image Steganography ======  
+      Enter choice: 3  
+      Enter plaintext to encrypt & hide: Mihir Dabhi  
+      Enter rail key: 2  
+      Enter input image path: input.png  
+      Enter output image path: stego.png  
+      [+] Message encoded into image successfully! Saved as: stego.png  
+
+      Enter choice: 4  
+      Enter stego image path: stego.png  
+      Enter rail key: 2  
+      Hidden (Encrypted) Message: MIHRDABI  
+      Decrypted Text: Mihir Dabhi  
+    </div>
+
+    <div class="images">
+      <div>
+        <p style="text-align:center;">Original Image</p>
+        <img src="input.png" alt="Original Image" />
+      </div>
+      <div>
+        <p style="text-align:center;">Stego Image</p>
+        <img src="stego.png" alt="Stego Image" />
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
